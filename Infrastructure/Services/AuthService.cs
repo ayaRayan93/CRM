@@ -1,5 +1,4 @@
-﻿using BCrypt.Net;
-using Application.Interfaces;
+﻿
 using Dapper;
 using Domian.Entities;
 using Microsoft.Extensions.Configuration;
