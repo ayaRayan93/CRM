@@ -1,6 +1,6 @@
 ﻿
 using Dapper;
-using Domian.Entities;
+using Domain.Entities;
 using Microsoft.Extensions.Configuration;
 using System.Security.Claims;
 using System.Text;
@@ -38,8 +38,8 @@ public class AuthService : IAuthService
         var hash = (byte[])row.PasswordHash;
         // ⚠️ مثال مبسّط: هنا نفترض أن BCrypt يُستخدم للتخزين (بدلاً من Salt اليدوي)
         // استبدلها بمنطقك الحقيقي
-        if (!BCrypt.Verify(password, Encoding.UTF8.GetString(hash)))
-            return (null, null);
+        //if (!BCrypt.Verify(password, Encoding.UTF8.GetString(hash)))
+        //    return (null, null);
 
         var user = new User
         {

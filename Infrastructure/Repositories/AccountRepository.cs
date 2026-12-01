@@ -1,7 +1,7 @@
 ﻿using Application.Interfaces;
 
 using Dapper;
-using Domian.Entities;
+using Domain.Entities;
 
 namespace Infrastructure.Repositories;
 

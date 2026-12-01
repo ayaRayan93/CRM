@@ -1,4 +1,4 @@
-﻿using Domian.Entities;
+﻿using Domain.Entities;
 using Dapper;
 
 namespace Infrastructure.Repositories;
