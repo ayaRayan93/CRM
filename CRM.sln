@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36511.14
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12503.80 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application", "Application\Application.csproj", "{380B44C6-65A0-4910-B028-F56A32C318C0}"
 EndProject
@@ -14,6 +14,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API", "API\API.csproj", "{0
 	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{55BBCDEB-CC5D-4706-BDE7-6772ED810F3C}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "CRM_fd", "CRM_fd\CRM_fd.esproj", "{13975EF5-12A0-2CEC-1CDF-DB65A3BDD3DB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -37,6 +39,12 @@ Global
 		{55BBCDEB-CC5D-4706-BDE7-6772ED810F3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{55BBCDEB-CC5D-4706-BDE7-6772ED810F3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{55BBCDEB-CC5D-4706-BDE7-6772ED810F3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13975EF5-12A0-2CEC-1CDF-DB65A3BDD3DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13975EF5-12A0-2CEC-1CDF-DB65A3BDD3DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13975EF5-12A0-2CEC-1CDF-DB65A3BDD3DB}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{13975EF5-12A0-2CEC-1CDF-DB65A3BDD3DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13975EF5-12A0-2CEC-1CDF-DB65A3BDD3DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13975EF5-12A0-2CEC-1CDF-DB65A3BDD3DB}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
