@@ -78,6 +78,14 @@ import { LoginRequest } from '../../../Core/models/user.model';
       width: 100%;
       max-width: 420px;
     }
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.form-control {
+  width: 100%;
+}
   `]
 })
 export class LoginComponent {
