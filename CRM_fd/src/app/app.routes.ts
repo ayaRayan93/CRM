@@ -38,5 +38,11 @@ export const routes: Routes = [
     import('./features/accounts/account-form/account-form.component')
       .then(m => m.AccountFormComponent)
 },
+{
+  path: 'opportunities',
+  loadComponent: () =>
+    import('./features/opportunities/pipeline.component')
+      .then(m => m.PipelineComponent)
+},
   { path: '**', redirectTo: 'login' }
 ];
